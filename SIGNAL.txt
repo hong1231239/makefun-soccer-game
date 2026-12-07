@@ -1,0 +1,1 @@
+MF-URL https://raw.githubusercontent.com/hong1231239/makefun-soccer-game/transcripts/bundle.tar.gz d3fbb6c28af458f98e9895cc26eb310c93a402b574a2e7b24c6371bfa465414e
